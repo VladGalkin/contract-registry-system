@@ -66,9 +66,9 @@ Backlog помогает не держать все задачи в голове
 | BL-001 | Создать Git-репозиторий проекта                       | High      | Done    | [[Architecture]]                                                           |
 | BL-002 | Создать структуру документации проекта                | High      | Done    | [[Vision]], [[Glossary]]                                                   |
 | BL-003 | Создать Angular-проект                                | High      | Done    | [[Architecture]]                                                           |
-| BL-004 | Создать NestJS-проект                                 | High      | Planned | [[Architecture]]                                                           |
-| BL-005 | Настроить PostgreSQL через Docker Compose             | High      | Backlog | [[Architecture]], [[DatabaseDesign]]                                       |
-| BL-006 | Подключить Prisma ORM                                 | High      | Backlog | [[ADR#ADR-004. Использование Prisma ORM]]                                  |
+| BL-004 | Создать NestJS-проект                                 | High      | Done    | [[Architecture]]                                                           |
+| BL-005 | Настроить PostgreSQL через Docker Compose             | High      | Planned | [[Architecture]], [[DatabaseDesign]]                                       |
+| BL-006 | Подключить Prisma ORM                                 | High      | Planned | [[ADR#ADR-004. Использование Prisma ORM]]                                  |
 | BL-007 | Описать первичную схему БД в Prisma                   | High      | Backlog | [[DatabaseDesign]]                                                         |
 | BL-008 | Создать миграции БД                                   | High      | Backlog | [[DatabaseDesign]]                                                         |
 | BL-009 | Реализовать сиды справочников ролей                   | High      | Backlog | [[DatabaseDesign#4. Таблица roles]]                                        |

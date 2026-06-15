@@ -61,48 +61,48 @@ Backlog помогает не держать все задачи в голове
 
 # 4. Backlog MVP / Версия 1 — Реестр договоров
 
-|ID|Задача|Приоритет|Статус|Связанные требования|
-|---|---|---|---|---|
-|BL-001|Создать Git-репозиторий проекта|High|Backlog|[[Architecture]]|
-|BL-002|Создать структуру документации проекта|High|Done|[[Vision]], [[Glossary]]|
-|BL-003|Создать Angular-проект|High|Backlog|[[Architecture]]|
-|BL-004|Создать NestJS-проект|High|Backlog|[[Architecture]]|
-|BL-005|Настроить PostgreSQL через Docker Compose|High|Backlog|[[Architecture]], [[DatabaseDesign]]|
-|BL-006|Подключить Prisma ORM|High|Backlog|[[ADR#ADR-004. Использование Prisma ORM]]|
-|BL-007|Описать первичную схему БД в Prisma|High|Backlog|[[DatabaseDesign]]|
-|BL-008|Создать миграции БД|High|Backlog|[[DatabaseDesign]]|
-|BL-009|Реализовать сиды справочников ролей|High|Backlog|[[DatabaseDesign#4. Таблица roles]]|
-|BL-010|Реализовать сиды статусов договоров|High|Backlog|[[DatabaseDesign#7. Таблица contract_statuses]]|
-|BL-011|Реализовать сиды признаков договоров|High|Backlog|[[DatabaseDesign#8. Таблица contract_directions]]|
-|BL-012|Реализовать модуль авторизации|High|Backlog|[[FunctionalRequirements#FR-001. Авторизация пользователей]]|
-|BL-013|Реализовать страницу входа|High|Backlog|[[UserStories#US-001. Вход в систему]]|
-|BL-014|Реализовать выход из системы|High|Backlog|[[FunctionalRequirements#FR-002. Выход из системы]]|
-|BL-015|Реализовать роли и guards на backend|High|Backlog|[[FunctionalRequirements#FR-003. Разграничение прав доступа]]|
-|BL-016|Реализовать защиту маршрутов на frontend|High|Backlog|[[FunctionalRequirements#FR-003. Разграничение прав доступа]]|
-|BL-017|Реализовать управление пользователями|Medium|Backlog|[[FunctionalRequirements#FR-004. Управление пользователями]]|
-|BL-018|Реализовать список контрагентов|High|Backlog|[[FunctionalRequirements#FR-015. Управление контрагентами]]|
-|BL-019|Реализовать создание контрагента|High|Backlog|[[UserStories#US-010. Создание контрагента]]|
-|BL-020|Реализовать редактирование контрагента|High|Backlog|[[UserStories#US-011. Редактирование контрагента]]|
-|BL-021|Реализовать поиск контрагентов|Medium|Backlog|[[FunctionalRequirements#FR-015. Управление контрагентами]]|
-|BL-022|Реализовать список договоров|High|Backlog|[[FunctionalRequirements#FR-005. Просмотр списка договоров]]|
-|BL-023|Реализовать карточку договора|High|Backlog|[[FunctionalRequirements#FR-009. Просмотр карточки договора]]|
-|BL-024|Реализовать создание договора|High|Backlog|[[FunctionalRequirements#FR-006. Создание карточки договора]]|
-|BL-025|Реализовать редактирование договора|High|Backlog|[[FunctionalRequirements#FR-008. Редактирование карточки договора]]|
-|BL-026|Реализовать валидацию формы договора|High|Backlog|[[FunctionalRequirements#FR-007. Обязательные поля карточки договора]]|
-|BL-027|Реализовать выбор контрагента в карточке договора|High|Backlog|[[FunctionalRequirements#FR-017. Выбор контрагента при создании договора]]|
-|BL-028|Реализовать поиск договоров|High|Backlog|[[FunctionalRequirements#FR-011. Поиск договоров]]|
-|BL-029|Реализовать фильтрацию договоров|High|Backlog|[[FunctionalRequirements#FR-012. Фильтрация договоров]]|
-|BL-030|Реализовать сортировку договоров|Medium|Backlog|[[FunctionalRequirements#FR-013. Сортировка договоров]]|
-|BL-031|Реализовать пагинацию договоров|High|Backlog|[[FunctionalRequirements#FR-014. Пагинация списка договоров]]|
-|BL-032|Реализовать архивирование договоров|Medium|Backlog|[[FunctionalRequirements#FR-010. Архивирование договора]]|
-|BL-033|Реализовать уведомления о сроках договоров|High|Backlog|[[FunctionalRequirements#FR-021. Уведомления о сроках окончания договора]]|
-|BL-034|Реализовать список уведомлений|High|Backlog|[[FunctionalRequirements#FR-023. Просмотр уведомлений]]|
-|BL-035|Реализовать отметку уведомления как просмотренного|Medium|Backlog|[[FunctionalRequirements#FR-024. Отметка уведомления как просмотренного]]|
-|BL-036|Реализовать ежедневную проверку сроков договоров|High|Backlog|[[Architecture#12. Уведомления]]|
-|BL-037|Реализовать обработку ошибок backend|Medium|Backlog|[[NonFunctionalRequirements#NFR-020. Обработка ошибок]]|
-|BL-038|Реализовать понятные сообщения об ошибках на frontend|Medium|Backlog|[[NonFunctionalRequirements#NFR-008. Понятные ошибки и подсказки]]|
-|BL-039|Провести первичное тестирование MVP|High|Backlog|[[Roadmap]]|
-|BL-040|Подготовить README проекта|Medium|Backlog|[[Architecture]]|
+| ID     | Задача                                                | Приоритет | Статус  | Связанные требования                                                       |
+| ------ | ----------------------------------------------------- | --------- | ------- | -------------------------------------------------------------------------- |
+| BL-001 | Создать Git-репозиторий проекта                       | High      | Done    | [[Architecture]]                                                           |
+| BL-002 | Создать структуру документации проекта                | High      | Done    | [[Vision]], [[Glossary]]                                                   |
+| BL-003 | Создать Angular-проект                                | High      | Done    | [[Architecture]]                                                           |
+| BL-004 | Создать NestJS-проект                                 | High      | Planned | [[Architecture]]                                                           |
+| BL-005 | Настроить PostgreSQL через Docker Compose             | High      | Backlog | [[Architecture]], [[DatabaseDesign]]                                       |
+| BL-006 | Подключить Prisma ORM                                 | High      | Backlog | [[ADR#ADR-004. Использование Prisma ORM]]                                  |
+| BL-007 | Описать первичную схему БД в Prisma                   | High      | Backlog | [[DatabaseDesign]]                                                         |
+| BL-008 | Создать миграции БД                                   | High      | Backlog | [[DatabaseDesign]]                                                         |
+| BL-009 | Реализовать сиды справочников ролей                   | High      | Backlog | [[DatabaseDesign#4. Таблица roles]]                                        |
+| BL-010 | Реализовать сиды статусов договоров                   | High      | Backlog | [[DatabaseDesign#7. Таблица contract_statuses]]                            |
+| BL-011 | Реализовать сиды признаков договоров                  | High      | Backlog | [[DatabaseDesign#8. Таблица contract_directions]]                          |
+| BL-012 | Реализовать модуль авторизации                        | High      | Backlog | [[FunctionalRequirements#FR-001. Авторизация пользователей]]               |
+| BL-013 | Реализовать страницу входа                            | High      | Backlog | [[UserStories#US-001. Вход в систему]]                                     |
+| BL-014 | Реализовать выход из системы                          | High      | Backlog | [[FunctionalRequirements#FR-002. Выход из системы]]                        |
+| BL-015 | Реализовать роли и guards на backend                  | High      | Backlog | [[FunctionalRequirements#FR-003. Разграничение прав доступа]]              |
+| BL-016 | Реализовать защиту маршрутов на frontend              | High      | Backlog | [[FunctionalRequirements#FR-003. Разграничение прав доступа]]              |
+| BL-017 | Реализовать управление пользователями                 | Medium    | Backlog | [[FunctionalRequirements#FR-004. Управление пользователями]]               |
+| BL-018 | Реализовать список контрагентов                       | High      | Backlog | [[FunctionalRequirements#FR-015. Управление контрагентами]]                |
+| BL-019 | Реализовать создание контрагента                      | High      | Backlog | [[UserStories#US-010. Создание контрагента]]                               |
+| BL-020 | Реализовать редактирование контрагента                | High      | Backlog | [[UserStories#US-011. Редактирование контрагента]]                         |
+| BL-021 | Реализовать поиск контрагентов                        | Medium    | Backlog | [[FunctionalRequirements#FR-015. Управление контрагентами]]                |
+| BL-022 | Реализовать список договоров                          | High      | Backlog | [[FunctionalRequirements#FR-005. Просмотр списка договоров]]               |
+| BL-023 | Реализовать карточку договора                         | High      | Backlog | [[FunctionalRequirements#FR-009. Просмотр карточки договора]]              |
+| BL-024 | Реализовать создание договора                         | High      | Backlog | [[FunctionalRequirements#FR-006. Создание карточки договора]]              |
+| BL-025 | Реализовать редактирование договора                   | High      | Backlog | [[FunctionalRequirements#FR-008. Редактирование карточки договора]]        |
+| BL-026 | Реализовать валидацию формы договора                  | High      | Backlog | [[FunctionalRequirements#FR-007. Обязательные поля карточки договора]]     |
+| BL-027 | Реализовать выбор контрагента в карточке договора     | High      | Backlog | [[FunctionalRequirements#FR-017. Выбор контрагента при создании договора]] |
+| BL-028 | Реализовать поиск договоров                           | High      | Backlog | [[FunctionalRequirements#FR-011. Поиск договоров]]                         |
+| BL-029 | Реализовать фильтрацию договоров                      | High      | Backlog | [[FunctionalRequirements#FR-012. Фильтрация договоров]]                    |
+| BL-030 | Реализовать сортировку договоров                      | Medium    | Backlog | [[FunctionalRequirements#FR-013. Сортировка договоров]]                    |
+| BL-031 | Реализовать пагинацию договоров                       | High      | Backlog | [[FunctionalRequirements#FR-014. Пагинация списка договоров]]              |
+| BL-032 | Реализовать архивирование договоров                   | Medium    | Backlog | [[FunctionalRequirements#FR-010. Архивирование договора]]                  |
+| BL-033 | Реализовать уведомления о сроках договоров            | High      | Backlog | [[FunctionalRequirements#FR-021. Уведомления о сроках окончания договора]] |
+| BL-034 | Реализовать список уведомлений                        | High      | Backlog | [[FunctionalRequirements#FR-023. Просмотр уведомлений]]                    |
+| BL-035 | Реализовать отметку уведомления как просмотренного    | Medium    | Backlog | [[FunctionalRequirements#FR-024. Отметка уведомления как просмотренного]]  |
+| BL-036 | Реализовать ежедневную проверку сроков договоров      | High      | Backlog | [[Architecture#12. Уведомления]]                                           |
+| BL-037 | Реализовать обработку ошибок backend                  | Medium    | Backlog | [[NonFunctionalRequirements#NFR-020. Обработка ошибок]]                    |
+| BL-038 | Реализовать понятные сообщения об ошибках на frontend | Medium    | Backlog | [[NonFunctionalRequirements#NFR-008. Понятные ошибки и подсказки]]         |
+| BL-039 | Провести первичное тестирование MVP                   | High      | Backlog | [[Roadmap]]                                                                |
+| BL-040 | Подготовить README проекта                            | Medium    | Backlog | [[Architecture]]                                                           |
 
 ---
 
